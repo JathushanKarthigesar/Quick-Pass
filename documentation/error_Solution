@@ -1,0 +1,4 @@
+qt.qpa.plugin: ERROR
+
+~ $ export QT_DEBUG_PLUGINS=1
+Move all the file from /usr/... to /henry/...

@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* base styles
+* {
+  margin: 0;
+  font-family: "Noto Sans";
+  color: #333;
+} */
+
+.navbar {
+  padding: 5px;
+  display: flex;
+  align-items: left;
+  margin: 0 auto;
+  border-bottom: 1px solid #f2f2f2;
+  background-color: #2e2e2e;
+}
+.navbar h1 {
+  color: #ffffff;
+  text-align: right;
+}
+.navbar .links {
+  margin-left: auto;
+  color: #fff;
+  align-items: left;
+}
+.navbar a {
+  margin-left: 16px;
+  text-decoration: none;
+  padding: 6px;
+  color: #fff;
+}
+.navbar a:hover {
+  color: #44dbdb;
+}
+.content {
+  margin: 0px auto;
+  padding: 20px;
+  min-height: 90vh;
+}
+
+/* Home*/
+.home {
+  margin: 0 auto;
+  text-align: left;
+}
+.homeh {
+  text-align: center;
+  color: rgb(255, 255, 255);
+}
+.homeh h2 {
+  color: white;
+}
+
+.home h2 {
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 10px;
+}
+.home-border {
+  display: block;
+  width: 500px;
+  height: 3px;
+  background: #e71b1b;
+  margin-left: 31%;
+  z-index: 1000;
+}
+
+.logoimg {
+  height: 75px;
+  width: 100px;
+  margin-right: 5px;
+}
+
+/*Not Found */
+.not-found {
+}
+
+.not-found button {
+  background: #35e4f1;
+  color: #fff;
+  border: 0;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: larger;
+  text-align: center;
+  margin-left: 47%;
+}
+
+.my-reset {
+  /* Global resets (e.g. font family) */
+}

@@ -1,0 +1,30 @@
+Run Live Stream Video
+raspivid -o - -t 0 -w 800 -h 400 -fps 24  | cvlc -vvv stream:///dev/stdin --sout '#standard{access=http,mux=ts,dis=:8160}' :demux=h264
+
+sudo libcamera-hello -t 0
+
+Token: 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
+
+
+lcd_rotate=2
+
+#uncomment to overclock the arm. 700 MHz is the default.
+#arm_freq=800
+
+# Uncomment some or all of these to enable the optional hardware interfaces
+dtparam=i2c_arm=on,i2c_arm_baudrate=400000
+#dtparam=i2s=on
+dtparam=spi=on
+
+# Enable audio (loads snd_bcm2835)
+dtparam=audio=on
+
+# Automatically load overlays for detected cameras
+#start_x=1
+start_x=1
+# Automatically load overlays for detected DSI displays
+display_auto_detect=1
+
+# Enable DRM VC4 V3D driver
+#dtoverlay=vc4-kms-v3d
+max_framebuffers=2
